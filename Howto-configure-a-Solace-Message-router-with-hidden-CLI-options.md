@@ -294,9 +294,6 @@ would that make it clearer?_**
 
 Solutions_** and is based in Basel, Switzerland.
 His passion are the **_Internet of Things (IoT), Big Data, Linux and IAM solutions._**
-Ulrich can be reached at ulrich.tehrani@t-systems.com.
 
-T-Systems uses Solace for some of the most challenging IoT deployments such as global connected car projects with millions 
 
-of cars, as well as the default message broker for small scale IoT projects with only 10s to 100s of connected devices. 
 
