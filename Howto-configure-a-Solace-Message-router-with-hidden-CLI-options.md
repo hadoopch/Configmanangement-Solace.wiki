@@ -290,9 +290,7 @@ would that make it clearer?_**
 
 
 # About the Author
-**_Ulrich Tehrani_** works for **_T-Systems Schweiz AG_** as Senior System Engineer in the Portfolio Unit **_Digital 
-
-Solutions_** and is based in Basel, Switzerland.
+**_Ulrich Tehrani_** works for **_T-Systems Schweiz AG_** as Senior System Engineer in the Portfolio Unit **_DigitalSolutions_** and is based in Basel, Switzerland.
 His passion are the **_Internet of Things (IoT), Big Data, Linux and IAM solutions._**
 
 
